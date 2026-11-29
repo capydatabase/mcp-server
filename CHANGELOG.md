@@ -6,7 +6,7 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 ## [Unreleased]
 
-## [3.0.0] - 2026-11-24
+## [3.0.0] - 2026-11-29
 
 Prepared for the Claude directory's review: the portal's sync flagged every tool's annotations,
 its criteria reject a tool that both reads and writes, and the submission form has the owner attest
@@ -29,7 +29,7 @@ that descriptions hold no instructions.
   the tool there. The hosted server now lists 72 tools (30 that write), the stdio server 73 (31).
 - **Breaking:** the license is `LGPL-3.0-only` (was MIT). `LICENSE` holds the GNU Lesser General
   Public License, version 3, and `COPYING` the GNU General Public License it builds on; both ship in
-  the package. Versions up to 2.8.1 stay under the MIT license.
+  the package. Versions up to 2.8.0 stay under the MIT license.
 - Every tool sends its title twice, as `title` and as `annotations.title`, and states
   `readOnlyHint` as an explicit boolean (`false` on the tools that write, which also state
   `destructiveHint`). The directory's portal takes the listing name from `annotations.title` and
@@ -46,6 +46,13 @@ that descriptions hold no instructions.
 - `query_sql`, `execute_sql`, `query_preview_sql` and `execute_preview_sql` end their descriptions
   with the public documentation URL, which the portal asks of a tool that takes free-form input;
   `query_sql` and `execute_sql` name what they run against (the project's CapyDB Postgres database).
+- **PostgreSQL 19 is generally available on CapyDB.** `create_project` and
+  `create_ephemeral_database` no longer describe `postgres_version` 19 as a beta, and
+  `list_postgres_versions` explains the channels as they now are: `previous` the oldest GA major,
+  `stable` the proven ones (the default among them), `current` the newest, `beta` an upstream
+  pre-release listed only while one is on offer. `execute_sql` asks for `RETURNING old.*, new.*` on
+  Postgres 18 and newer cells, not 18 only.
+- `engines.node` is `>=24.22.3`.
 
 ### Added
 
@@ -67,18 +74,6 @@ that descriptions hold no instructions.
   database's connection strings come from `get_connection_strings`.
 - `claim_ephemeral_database` said the call "starts the device login", which the hosted server does
   not have; it now says a signed-in account with an active subscription is required.
-
-## [2.8.1] - 2026-11-20
-
-### Changed
-
-- **PostgreSQL 19 is generally available on CapyDB.** `create_project` and
-  `create_ephemeral_database` no longer describe `postgres_version` 19 as a beta, and
-  `list_postgres_versions` explains the channels as they now are: `previous` the oldest GA major,
-  `stable` the proven ones (the default among them), `current` the newest, `beta` an upstream
-  pre-release listed only while one is on offer. `execute_sql` asks for `RETURNING old.*, new.*` on
-  Postgres 18 and newer cells, not 18 only.
-- Dev tooling: `engines.node` is `>=24.22.3`. `packageManager` stays pnpm 12.21.0 (12.22.0 is only on pnpm's `next-12` tag and unverified on Vercel). No runtime change.
 
 ## [2.8.0] - 2026-11-17
 
