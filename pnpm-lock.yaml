@@ -194,7 +194,7 @@ importers:
     devDependencies:
       '@capydb/sdk':
         specifier: ^1.27.0
-        version: 1.27.0
+        version: 1.28.0
       '@commitlint/cli':
         specifier: ^21.3.0
         version: 21.3.0(conventional-commits-parser@7.1.4)(typescript@7.1.0-dev.20261129.1)
@@ -230,9 +230,9 @@ packages:
     resolution: {integrity: sha512-qehxGkRj55h/ff8EMaJ+cYhyaKlHIxqYDn682wQD7RNp9UujOQsHog2uS0r2vzr4pW+sXf90NeeayjcNaX3fFg==}
     engines: {node: '>=6.9.0'}
 
-  '@capydb/sdk@1.27.0':
-    resolution: {integrity: sha512-/oOzy5dxrkQe5ExLGrDeYqggIIMX2ANvwVlbnDXxmuS0kZ05DWUd+rSnXFNDtshqCuA28B2qRjWCO9Noy1fErw==}
-    engines: {node: '>=24.22.2'}
+  '@capydb/sdk@1.28.0':
+    resolution: {integrity: sha512-83a9tsP6C378o2WArTCuksXz7Z3QKsvuuTJqzH5GJD+XKfqTQZ2USgM+HQvdGYuNf3vEbMRO8uOCv0ELKGRSlg==}
+    engines: {node: '>=24.22.3'}
 
   '@commitlint/cli@21.3.0':
     resolution: {integrity: sha512-64hJOwbVJJHG22QtHtJyyvksh9cvNN8fS6LhazEayjaR0vY20uug9RL5wMqyA7FV5sqfXC5PunyPMsxHqATRPA==}
@@ -1215,7 +1215,7 @@ snapshots:
 
   '@babel/helper-validator-identifier@7.29.7': {}
 
-  '@capydb/sdk@1.27.0': {}
+  '@capydb/sdk@1.28.0': {}
 
   '@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@7.1.0-dev.20261129.1)':
     dependencies:
