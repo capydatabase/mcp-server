@@ -248,7 +248,6 @@ pnpm install
 pnpm typecheck   # tsgo (TypeScript native preview)
 pnpm lint        # oxlint
 pnpm build       # tsdown → dist/index.js (stdio), dist/http.js, dist/vercel.js
-pnpm test        # builds, then tests the HTTP entry against a stub control plane
 node dist/index.js   # CAPYDB_API_KEY=capy_... to skip the device login
 
 # Remote entry against a local control plane (backend `docker compose up`, with

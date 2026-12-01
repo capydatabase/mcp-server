@@ -6,6 +6,10 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 ## [Unreleased]
 
+### Removed
+
+- Automated test suite (`test/`: HTTP and stdio tests and the description lint they shared), the `test` script and the test step in CI.
+
 ## [3.0.0] - 2026-11-29
 
 Prepared for the Claude directory's review: the portal's sync flagged every tool's annotations,

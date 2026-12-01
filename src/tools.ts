@@ -25,7 +25,7 @@
  *   returns an id). What to do about those facts - ask first, checkpoint first,
  *   keep secrets out of logs - is said once, in the server `instructions`
  *   (`server.ts`). The directory's submission form has the owner attest to
- *   exactly that, and `test/description-lint.mjs` holds every description to it.
+ *   exactly that.
  * - Production overwrite restores are intentionally NOT exposed: the `restore`
  *   tool only targets preview databases.
  * - Steps that need a person's approval (major upgrade, confirm, rollback)

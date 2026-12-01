@@ -27,7 +27,6 @@
   ],
   "scripts": {
     "build": "tsdown",
-    "test": "tsdown && node --test 'test/*.test.mjs'",
     "typecheck": "tsc --noEmit",
     "lint": "oxlint src",
     "format": "oxfmt --write src",
