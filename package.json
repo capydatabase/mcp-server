@@ -41,7 +41,7 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@capydb/sdk": "^1.27.0",
+    "@capydb/sdk": "^1.28.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@types/node": "^26.6.11",
@@ -51,7 +51,7 @@
     "tsdown": "0.23.7",
     "typescript": "next"
   },
-  "packageManager": "pnpm@12.23.0",
+  "packageManager": "pnpm@12.25.1",
   "engines": {
     "node": ">=24.22.3"
   },
