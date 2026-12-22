@@ -40,17 +40,17 @@
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@capydb/sdk": "^1.28.0",
+    "@capydb/sdk": "^1.29.0",
     "@commitlint/cli": "^21.3.0",
     "@commitlint/config-conventional": "^21.3.0",
     "@types/node": "^26.6.12",
     "lefthook": "^2.3.2",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.84.0",
     "oxlint": "^1.97.0",
-    "tsdown": "0.23.10",
+    "tsdown": "0.23.11",
     "typescript": "next"
   },
-  "packageManager": "pnpm@12.29.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": ">=24.24.0"
   },

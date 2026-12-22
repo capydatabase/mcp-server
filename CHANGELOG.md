@@ -17,7 +17,7 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 ### Changed
 
 - `update_project_settings` says that `always_on: true` needs the Ship or Business plan.
-- `@modelcontextprotocol/server` 2.5.0; dev tooling: lefthook 2.3, oxfmt 0.82, oxlint 1.97, tsdown 0.23.10, pnpm 12.29.0. `engines.node` is `>=24.24.0`.
+- `@modelcontextprotocol/server` 2.5.0; dev tooling: lefthook 2.3, oxfmt 0.84, oxlint 1.99, tsdown 0.23.11, pnpm 12.30.1. `engines.node` is `>=24.24.0`.
 
 ## [3.0.0] - 2026-11-29
 
