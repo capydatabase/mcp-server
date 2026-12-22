@@ -898,9 +898,7 @@ export class CapyDBClient {
 
   // ---- Restore points --------------------------------------------------------
 
-  async listRestorePoints(
-    projectId: string,
-  ): Promise<{
+  async listRestorePoints(projectId: string): Promise<{
     restore_points: RestorePoint[];
     pitr_window_days: number;
     pitr_available: boolean;

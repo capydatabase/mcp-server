@@ -6,6 +6,10 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 ## [Unreleased]
 
+## [3.1.1] - 2026-12-22
+
+First published build of 3.1: the 3.1.0 tag never reached npm (its publish stopped on a formatting check).
+
 ## [3.1.0] - 2026-12-22
 
 ### Added
