@@ -462,8 +462,9 @@ export function registerTools(
       description:
         "Changes a project's environment and sleep policy; get_project returns the current values. " +
         "always_on true keeps the database awake, so the first connection pays no wake-up delay and the database stops scaling to zero; false lets it sleep when idle and wake on the next connection. " +
+        "Keeping a database always on needs the Ship or Business plan: on Vibe, always_on true is refused and production databases sleep when idle too. " +
         "environment non_production unlocks operations that are refused on production (overwriting restores, deletion without an approval). " +
-        "Changing environment without always_on also resets always_on to that environment's default (production stays awake, non_production sleeps). A call that passes neither field is refused. " +
+        "Changing environment without always_on also resets always_on to that environment's default (production stays awake where the plan includes it, non_production sleeps). A call that passes neither field is refused. " +
         "Requires an organization-wide API key or an organization admin; a project-scoped key is refused with HTTP 403. " +
         "Idempotent: repeating a call with the same values changes nothing.",
       inputSchema: z.object({
@@ -1589,7 +1590,7 @@ export function registerTools(
     {
       ...readTool("List restore points"),
       description:
-        "Lists the project's named restore points and the PITR window (how many days back point-in-time recovery reaches).",
+        "Lists the project's named restore points and what point-in-time recovery can reach: pitr_available (false: there is no recovery snapshot right now, so use a backup), pitr_earliest_restorable_at (the earliest time a restore accepts) and pitr_window_days (the longest window).",
       inputSchema: z.object({
         project_id: z.string().describe("Project id."),
       }),

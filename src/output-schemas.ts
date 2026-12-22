@@ -312,6 +312,12 @@ const restorePointSchema = conforms<RestorePoint>()(
 export const restorePointsSchema = z.looseObject({
   restore_points: z.array(restorePointSchema),
   pitr_window_days: nullableNumber,
+  pitr_available: z
+    .boolean()
+    .describe("False: there is no recovery snapshot, so only backups can be restored."),
+  pitr_earliest_restorable_at: z
+    .string()
+    .describe("Earliest time a point-in-time restore accepts right now."),
 });
 
 export const sqlResultSchema = conforms<SQLQueryResult>()(

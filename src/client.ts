@@ -900,15 +900,19 @@ export class CapyDBClient {
 
   async listRestorePoints(
     projectId: string,
-  ): Promise<{ restore_points: RestorePoint[]; pitr_window_days: number }> {
+  ): Promise<{
+    restore_points: RestorePoint[];
+    pitr_window_days: number;
+    pitr_available: boolean;
+    pitr_earliest_restorable_at: string;
+  }> {
     const data = await this.request<{
       restore_points: RestorePoint[] | null;
       pitr_window_days: number;
+      pitr_available: boolean;
+      pitr_earliest_restorable_at: string;
     }>("GET", `/v1/projects/${encodeURIComponent(projectId)}/restore-points`);
-    return {
-      restore_points: data.restore_points ?? [],
-      pitr_window_days: data.pitr_window_days,
-    };
+    return { ...data, restore_points: data.restore_points ?? [] };
   }
 
   async createRestorePoint(

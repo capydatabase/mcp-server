@@ -6,12 +6,17 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 ## [Unreleased]
 
+### Added
+
+- `list_restore_points` returns `pitr_available` (false: the database has no recovery snapshot, so only backups can be restored) and `pitr_earliest_restorable_at`.
+
 ### Removed
 
 - Automated test suite (`test/`: HTTP and stdio tests and the description lint they shared), the `test` script and the test step in CI.
 
 ### Changed
 
+- `update_project_settings` says that `always_on: true` needs the Ship or Business plan.
 - `@modelcontextprotocol/server` 2.5.0; dev tooling: lefthook 2.3, oxfmt 0.82, oxlint 1.97, tsdown 0.23.10, pnpm 12.29.0. `engines.node` is `>=24.24.0`.
 
 ## [3.0.0] - 2026-11-29
