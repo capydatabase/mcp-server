@@ -10,6 +10,10 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 - Automated test suite (`test/`: HTTP and stdio tests and the description lint they shared), the `test` script and the test step in CI.
 
+### Changed
+
+- `@modelcontextprotocol/server` 2.5.0; dev tooling: lefthook 2.3, oxfmt 0.82, oxlint 1.97, tsdown 0.23.10, pnpm 12.29.0. `engines.node` is `>=24.24.0`.
+
 ## [3.0.0] - 2026-11-29
 
 Prepared for the Claude directory's review: the portal's sync flagged every tool's annotations,
