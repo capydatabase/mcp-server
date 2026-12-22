@@ -6,6 +6,8 @@ All notable changes to `@capydb/mcp` are documented here. The format follows
 
 ## [Unreleased]
 
+## [3.1.0] - 2026-12-22
+
 ### Added
 
 - `list_restore_points` returns `pitr_available` (false: the database has no recovery snapshot, so only backups can be restored) and `pitr_earliest_restorable_at`.
@@ -540,8 +542,11 @@ Tagged but never published to npm; its changes reach npm with 1.9.0.
   SQL, logs and observability. All diagnostics go to stderr; production-overwrite restore is
   deliberately not exposed as a tool.
 
-[Unreleased]: https://github.com/capydatabase/mcp-server/compare/v2.8.1...HEAD
 [2.8.1]: https://github.com/capydatabase/mcp-server/compare/v2.8.0...v2.8.1
+
+[Unreleased]: https://github.com/capydatabase/mcp-server/compare/v3.1.0...HEAD
+[3.1.0]: https://github.com/capydatabase/mcp-server/compare/v3.0.0...v3.1.0
+[3.0.0]: https://github.com/capydatabase/mcp-server/compare/v2.8.0...v3.0.0
 [2.8.0]: https://github.com/capydatabase/mcp-server/compare/v2.7.0...v2.8.0
 [2.7.0]: https://github.com/capydatabase/mcp-server/compare/v2.6.0...v2.7.0
 [2.6.0]: https://github.com/capydatabase/mcp-server/compare/v2.5.0...v2.6.0
